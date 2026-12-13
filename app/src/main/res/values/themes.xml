@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.HobbyVerse" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/lavender_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/lavender_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/charcoal_text</item>
+        <item name="colorSecondary">@color/lilac_muted</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/green_muted</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/charcoal_text</item>
+        <item name="colorOnSurfaceVariant">@color/secondary_text</item>
+        <item name="colorOutline">@color/card_stroke</item>
+        <item name="colorSurfaceContainer">@color/white</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorError">@color/danger_muted</item>
+        <item name="android:colorBackground">@color/ivory_warm</item>
+        <item name="android:windowBackground">@color/ivory_warm</item>
+        <item name="android:statusBarColor">@color/ivory_warm</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="linearProgressIndicatorStyle">@style/Widget.HV.LinearProgress</item>
+        <item name="circularProgressIndicatorStyle">@style/Widget.HV.CircularProgress</item>
+    </style>
+
+    <!-- Continuous progress bars without the Material 3 gap and stop dot -->
+    <style name="Widget.HV.LinearProgress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="indicatorTrackGapSize">0dp</item>
+        <item name="trackStopIndicatorSize">0dp</item>
+    </style>
+
+    <style name="Widget.HV.CircularProgress" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="indicatorTrackGapSize">0dp</item>
+    </style>
+
+    <style name="Theme.HobbyVerse.Splash">
+        <item name="android:windowBackground">@color/ivory_warm</item>
+    </style>
+
+    <!-- Components -->
+    <style name="Widget.HV.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/lavender_secondary</item>
+    </style>
+
+    <style name="Widget.HV.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="backgroundTint">@color/button_primary_bg</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="cornerRadius">@dimen/card_radius_small</item>
+    </style>
+
+    <style name="Widget.HV.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/lavender_primary</item>
+        <item name="hintTextColor">@color/lavender_primary</item>
+        <item name="boxCornerRadiusTopStart">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/card_radius_small</item>
+    </style>
+
+    <style name="Widget.HV.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/lavender_primary</item>
+        <item name="strokeColor">@color/lilac_muted</item>
+        <item name="cornerRadius">@dimen/card_radius_small</item>
+    </style>
+
+    <style name="Widget.HV.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/lavender_primary</item>
+        <item name="hintTextColor">@color/lavender_primary</item>
+        <item name="boxCornerRadiusTopStart">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/card_radius_small</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/card_radius_small</item>
+    </style>
+
+    <style name="Widget.HV.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">36dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="backgroundTint">@color/chip_bg</item>
+        <item name="strokeColor">@color/card_stroke</item>
+    </style>
+
+    <style name="ShapeAppearance.HV.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/card_radius</item>
+    </style>
+
+    <style name="ShapeAppearance.HV.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.HV.Fab" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <!-- Typography: serif display headings give an editorial feel, sans-serif for UI text -->
+    <style name="Text.HV.Display" parent="">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/charcoal_text</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Text.HV.Title" parent="">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/charcoal_text</item>
+    </style>
+
+    <style name="Text.HV.Section" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_section</item>
+        <item name="android:textColor">@color/charcoal_text</item>
+    </style>
+
+    <style name="Text.HV.Body" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/charcoal_text</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="Text.HV.Label" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/secondary_text</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="Text.HV.Stat" parent="">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textSize">@dimen/text_stat</item>
+        <item name="android:textColor">@color/charcoal_text</item>
+    </style>
+
+</resources>

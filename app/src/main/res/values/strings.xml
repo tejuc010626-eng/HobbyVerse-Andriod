@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HobbyVerse</string>
+    <string name="tagline">Make time for what you love.</string>
+    <string name="cd_logo">HobbyVerse logo</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_hobbies">Hobbies</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding -->
+    <string name="onb_eyebrow">WELCOME</string>
+    <string name="onb_title">A quiet space for the things you love doing.</string>
+    <string name="onb_feature_track_title">Track your time</string>
+    <string name="onb_feature_track_body">Log sessions for every hobby and watch the hours add up.</string>
+    <string name="onb_feature_journal_title">Keep a photo journal</string>
+    <string name="onb_feature_journal_body">Capture your work as it grows, one photograph at a time.</string>
+    <string name="onb_feature_rewards_title">Grow with milestones</string>
+    <string name="onb_feature_rewards_body">Set goals, keep your streak and collect leaves along the way.</string>
+    <string name="onb_name_hint">What should we call you?</string>
+    <string name="onb_get_started">Get Started</string>
+    <string name="onb_name_too_long">Please keep your name under 30 characters</string>
+
+    <!-- Home -->
+    <string name="cd_profile">Open profile</string>
+    <string name="greeting_format">%1$s,</string>
+    <string name="stat_hobbies">Active hobbies</string>
+    <string name="stat_hours">Hours invested</string>
+    <string name="stat_streak">Day streak</string>
+    <string name="stat_points">Reward points</string>
+
+    <!-- Screen titles -->
+    <string name="title_hobbies">My Hobbies</string>
+    <string name="title_journal">Journal</string>
+    <string name="title_rewards">Rewards</string>
+    <string name="title_profile">Profile</string>
+    <string name="subtitle_hobbies">Everything you make time for</string>
+    <string name="subtitle_journal">Your progress, in photographs</string>
+    <string name="subtitle_rewards">Consistency, quietly celebrated</string>
+    <string name="subtitle_profile">You and your journey</string>
+
+    <!-- Empty states -->
+    <string name="empty_hobbies_title">No hobbies yet</string>
+    <string name="empty_hobbies_body">Add the first thing you love doing and start tracking your time.</string>
+    <string name="empty_journal_title">Your journal is empty</string>
+    <string name="empty_journal_body">Photographs of your progress will appear here.</string>
+
+    <!-- Rewards / Profile summary -->
+    <string name="label_total_points">Total points</string>
+    <string name="label_current_streak">Current streak</string>
+    <string name="label_longest_streak">Longest streak</string>
+    <string name="label_total_hobbies">Hobbies</string>
+    <string name="label_total_hours">Hours</string>
+    <string name="label_achievements">Awards</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_edit">Edit hobby</string>
+    <string name="cd_delete">Delete hobby</string>
+    <string name="cd_cover">Cover photograph</string>
+
+    <!-- My Hobbies -->
+    <string name="hint_search">Search hobbies</string>
+    <string name="filter_all">All</string>
+    <string name="action_add_hobby">Add hobby</string>
+    <string name="empty_add_first">Add your first hobby</string>
+    <string name="empty_nomatch_title">No matching hobbies</string>
+    <string name="empty_nomatch_body">Try another name or category.</string>
+    <string name="fmt_hours">%1$s h</string>
+    <string name="fmt_percent">%1$d%%</string>
+    <string name="fmt_weekly">%1$s of %2$s h this week</string>
+    <string name="weekly_no_goal">No weekly goal</string>
+    <string name="delete_title">Delete “%1$s”?</string>
+    <string name="delete_hobby_msg">This permanently removes the hobby with its sessions, journal entries and milestones. Reward points you have already earned are kept.</string>
+    <string name="toast_hobby_deleted">Hobby deleted</string>
+
+    <!-- Add / edit hobby -->
+    <string name="title_new_hobby">New hobby</string>
+    <string name="title_edit_hobby">Edit hobby</string>
+    <string name="add_cover">Add a cover photograph</string>
+    <string name="add_cover_hint">Tap to choose from your gallery</string>
+    <string name="change_photo">Change photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="hint_hobby_name">Hobby name</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="hint_weekly_goal">Weekly time goal</string>
+    <string name="suffix_hours_week">hours / week</string>
+    <string name="hint_learning_goal">Personal learning goal (optional)</string>
+    <string name="hint_start_date">Start date</string>
+    <string name="action_save_hobby">Save Hobby</string>
+    <string name="err_name_required">Please enter a hobby name</string>
+    <string name="err_name_long">Keep the name under 40 characters</string>
+    <string name="err_category">Please choose a category</string>
+    <string name="err_goal_required">Please enter a weekly goal</string>
+    <string name="err_goal_range">Enter between 0.5 and 100 hours</string>
+    <string name="err_date">Please choose a valid start date</string>
+    <string name="err_date_future">Start date can’t be in the future</string>
+    <string name="toast_image_failed">Couldn’t load that photograph. Please try another.</string>
+    <string name="toast_image_loading">Preparing photograph…</string>
+    <string name="toast_hobby_saved">Hobby saved</string>
+    <string name="toast_save_failed">Couldn’t save. Please try again.</string>
+
+    <!-- Hobby details -->
+    <string name="hobby_not_found">This hobby no longer exists.</string>
+    <string name="label_since">Since %1$s</string>
+    <string name="ov_hours">Hours</string>
+    <string name="ov_week">This week</string>
+    <string name="ov_streak">Streak</string>
+    <string name="ov_milestones">Milestones</string>
+    <string name="fmt_weekly_progress">%1$d%% of weekly goal · %2$s of %3$s h</string>
+    <string name="section_time">Time invested</string>
+    <string name="toggle_week">Week</string>
+    <string name="toggle_month">Month</string>
+    <string name="fmt_summary_week">%1$s this week · %2$d sessions in total</string>
+    <string name="fmt_summary_month">%1$s this month · %2$d sessions in total</string>
+    <string name="section_learning">Learning progress</string>
+    <string name="learning_goal_none">No learning goal set yet.</string>
+    <string name="fmt_milestone_counts">%1$d completed · %2$d pending</string>
+    <string name="no_milestones">No milestones yet.</string>
+    <string name="fmt_milestone_done">Completed %1$s</string>
+    <string name="milestone_pending">Pending</string>
+    <string name="section_sessions">Recent sessions</string>
+    <string name="no_sessions">No sessions recorded yet.</string>
+    <string name="section_photos">Journal photographs</string>
+    <string name="no_photos">No photographs yet.</string>
+    <string name="no_notes">No notes</string>
+
+    <!-- Timer -->
+    <string name="title_session">Session</string>
+    <string name="hint_hobby">Hobby</string>
+    <string name="mode_timer">Timer</string>
+    <string name="mode_manual">Enter manually</string>
+    <string name="timer_zero">00:00:00</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_stop">Stop</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">In progress</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_stopped">Stopped · ready to save</string>
+    <string name="hint_session_date">Session date</string>
+    <string name="hint_hours">Hours</string>
+    <string name="hint_minutes">Minutes</string>
+    <string name="hint_session_notes">Session notes (optional)</string>
+    <string name="action_save_session">Save Session</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep">Keep</string>
+    <string name="action_done">Done</string>
+    <string name="discard_title">Discard this session?</string>
+    <string name="discard_msg">The time recorded so far will not be saved.</string>
+    <string name="err_session_short">Sessions need to be at least one minute long.</string>
+    <string name="err_manual_duration">Enter between 1 minute and 12 hours (minutes 0–59)</string>
+    <string name="timer_need_hobby">Add a hobby first, then start a session.</string>
+    <string name="timer_other_active">A session for %1$s is already in progress.</string>
+    <string name="session_saved_title">Session saved</string>
+    <string name="session_saved_msg">%1$s of %2$s recorded.</string>
+    <string name="earned_points">+%1$d points · %2$s</string>
+    <string name="earned_leaf">New leaf collected: %1$s</string>
+    <string name="earned_badge">Badge unlocked: %1$s</string>
+    <string name="action_start_session">Start Session</string>
+
+    <!-- Dashboard -->
+    <string name="active_running">Session in progress</string>
+    <string name="active_paused">Session paused</string>
+    <string name="active_stopped">Session ready to save</string>
+    <string name="section_weekly">This week</string>
+    <string name="fmt_week_total">%1$s in total</string>
+    <string name="fmt_week_goal">%1$d%% of your %2$s h weekly goal</string>
+    <string name="week_goal_none">Set weekly goals on your hobbies to track progress here.</string>
+    <string name="section_journey">Continue your journey</string>
+    <string name="journey_empty">Add a hobby to begin your journey.</string>
+    <string name="fmt_journey_meta">%1$s h invested · %2$d%% progress</string>
+    <string name="action_continue">Continue</string>
+    <string name="section_memories">Recent memories</string>
+    <string name="memories_empty">Photographs from your journal will appear here.</string>
+    <string name="section_quick">Quick actions</string>
+    <string name="qa_add_hobby">Add hobby</string>
+    <string name="qa_start_session">Start session</string>
+    <string name="qa_add_progress">Add progress</string>
+    <string name="qa_rewards">View rewards</string>
+
+    <!-- Journal -->
+    <string name="title_new_entry">New entry</string>
+    <string name="title_edit_entry">Edit entry</string>
+    <string name="cd_entry_photo">Progress photograph</string>
+    <string name="cd_edit_entry">Edit entry</string>
+    <string name="cd_delete_entry">Delete entry</string>
+    <string name="add_entry_photo">Add a photograph</string>
+    <string name="add_entry_photo_hint">Optional · capture where you are today</string>
+    <string name="hint_entry_title">Title</string>
+    <string name="label_progress_status">Progress</string>
+    <string name="hint_entry_date">Date</string>
+    <string name="hint_entry_description">Reflections (optional)</string>
+    <string name="action_save_entry">Save Entry</string>
+    <string name="action_add_entry">Add entry</string>
+    <string name="action_add_entry_short">Add progress</string>
+    <string name="journal_need_hobby">Add a hobby first, then document your progress.</string>
+    <string name="entry_not_found">This entry no longer exists.</string>
+    <string name="err_hobby_required">Please choose a hobby</string>
+    <string name="err_title_required">Please give this entry a title</string>
+    <string name="err_title_long">Keep the title under 60 characters</string>
+    <string name="err_entry_date">Choose today or an earlier date</string>
+    <string name="err_session_date">Choose today or an earlier date</string>
+    <string name="toast_entry_saved">Entry added to your journal</string>
+    <string name="toast_entry_updated">Entry updated</string>
+    <string name="toast_entry_deleted">Entry deleted</string>
+    <string name="fmt_entry_meta">%1$s · %2$s</string>
+    <string name="entry_no_description">No reflections written.</string>
+    <string name="delete_entry_title">Delete this entry?</string>
+    <string name="delete_entry_msg">“%1$s” and its photograph will be removed permanently.</string>
+    <string name="empty_journal_nohobby_title">Start with a hobby</string>
+    <string name="empty_journal_nohobby_body">Add a hobby, then capture your progress here in photographs and notes.</string>
+    <string name="empty_journal_filter_title">No entries yet</string>
+    <string name="empty_journal_filter_body">Nothing has been recorded for this hobby so far.</string>
+    <plurals name="entry_count">
+        <item quantity="one">%d entry</item>
+        <item quantity="other">%d entries</item>
+    </plurals>
+
+    <!-- Milestones -->
+    <string name="title_new_milestone">New milestone</string>
+    <string name="title_edit_milestone">Edit milestone</string>
+    <string name="hint_milestone_title">Milestone</string>
+    <string name="hint_milestone_description">Details (optional)</string>
+    <string name="err_milestone_title">Please name the milestone</string>
+    <string name="action_save">Save</string>
+    <string name="action_add_milestone_short">Add milestone</string>
+    <string name="action_mark_complete">Mark as complete</string>
+    <string name="action_mark_pending">Mark as pending</string>
+    <string name="cd_toggle_milestone">Toggle milestone</string>
+    <string name="cd_mark_complete">Mark milestone as complete</string>
+    <string name="cd_mark_pending">Mark milestone as pending</string>
+    <string name="cd_more">More options</string>
+    <string name="reward_dialog_title">Well done</string>
+    <string name="toast_milestone_done">Milestone completed</string>
+    <string name="delete_milestone_title">Delete this milestone?</string>
+    <string name="delete_milestone_msg">“%1$s” will be removed. Points already earned are kept.</string>
+
+    <!-- Rewards -->
+    <string name="fmt_awards_summary">%1$d of %2$d leaves · %3$d of %4$d badges</string>
+    <string name="section_leaves">Streak leaves</string>
+    <string name="section_badges">Badges</string>
+    <string name="section_points_history">Points history</string>
+    <string name="label_next_achievement">Next achievement</string>
+    <string name="fmt_badge_count">%1$d of %2$d unlocked</string>
+    <string name="fmt_badge_earned">Earned %1$s</string>
+    <string name="fmt_progress_hours">%1$s of %2$d hours</string>
+    <string name="fmt_progress_count">%1$d of %2$d</string>
+    <string name="fmt_points_plus">+%1$d</string>
+    <string name="points_history_empty">Points you earn will be listed here.</string>
+    <string name="leaves_all_collected">All five leaves collected. A remarkable rhythm.</string>
+    <string name="streak_hint_none">Complete a session to begin your first streak.</string>
+    <string name="streak_hint_today">You have practised today. Return tomorrow for day %1$d.</string>
+    <string name="streak_hint_restart">Your streak is resting. A session today begins a new one.</string>
+    <string name="cd_leaf_collected">%1$s collected, %2$d day streak</string>
+    <string name="cd_leaf_locked">%1$s not yet collected, needs a %2$d day streak</string>
+    <string name="cd_badge_unlocked">%1$s badge, unlocked</string>
+    <string name="cd_badge_locked">%1$s badge, locked, %2$s</string>
+    <plurals name="days_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="streak_hint_keep">
+        <item quantity="one">Practise today to keep your %d-day streak going.</item>
+        <item quantity="other">Practise today to keep your %d-day streak going.</item>
+    </plurals>
+    <plurals name="next_leaf">
+        <item quantity="one">Next: %1$s · %2$d more day in a row</item>
+        <item quantity="other">Next: %1$s · %2$d more days in a row</item>
+    </plurals>
+
+    <!-- Statistics -->
+    <string name="title_statistics">Statistics</string>
+    <string name="range_week">This week</string>
+    <string name="range_month">This month</string>
+    <string name="stats_time">Time</string>
+    <string name="stats_sessions">Sessions</string>
+    <string name="stats_active_days">Active days</string>
+    <string name="section_daily_activity">Daily activity</string>
+    <string name="section_distribution">Time by hobby</string>
+    <string name="stats_empty">No sessions recorded in this period yet.</string>
+    <string name="fmt_compare_value">%1$s · %2$d%%</string>
+    <string name="label_most_practised">Most practised</string>
+    <string name="label_least_practised">Least practised</string>
+    <string name="stats_none">—</string>
+    <string name="cd_open_statistics">Open statistics</string>
+
+    <!-- Profile -->
+    <string name="section_insights">Insights</string>
+    <string name="section_settings">Settings</string>
+    <string name="section_purpose">Why HobbyVerse</string>
+    <string name="setting_statistics">Statistics</string>
+    <string name="setting_daily_goal">Daily goal</string>
+    <string name="setting_reminders">Gentle reminders</string>
+    <string name="setting_reminders_hint">Saved as a preference</string>
+    <string name="setting_about">About HobbyVerse</string>
+    <string name="fmt_minutes">%1$d min</string>
+    <string name="fmt_version">HobbyVerse · version %1$s</string>
+    <string name="profile_photo">Profile photograph</string>
+    <string name="cd_change_photo">Change profile photograph</string>
+    <string name="cd_edit_name">Edit name</string>
+    <string name="edit_name_title">Your name</string>
+    <string name="hint_your_name">Name</string>
+    <string name="err_name_empty">Please enter a name</string>
+    <string name="daily_goal_title">Daily goal</string>
+    <string name="hint_daily_goal">Minutes per day</string>
+    <string name="err_daily_goal">Choose between %1$d and %2$d minutes</string>
+    <string name="about_body">Version %1$s\n\nA quiet place to track the time you give to the things you love, document your progress in photographs and celebrate consistency.\n\nEverything stays on this device. No account, no internet connection needed.</string>
+    <string name="sdg3_tag">SDG 3 · Good Health and Well-being</string>
+    <string name="sdg3_title">Time for yourself</string>
+    <string name="sdg3_body">Regular creative and physical hobbies reduce stress and support mental well-being. HobbyVerse encourages small, consistent sessions rather than pressure.</string>
+    <string name="sdg4_tag">SDG 4 · Quality Education</string>
+    <string name="sdg4_title">Learning for life</string>
+    <string name="sdg4_body">Milestones, learning goals and a photo journal turn hobbies into self-directed lifelong learning, with progress you can see.</string>
+    <plurals name="hobbies_tracking">
+        <item quantity="one">Tracking %d hobby</item>
+        <item quantity="other">Tracking %d hobbies</item>
+    </plurals>
+
+    <string-array name="weekday_initials">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+</resources>

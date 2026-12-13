@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reusable empty state: soft circle icon, title and message. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/emptyState"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="48dp"
+    android:paddingBottom="48dp">
+
+    <ImageView
+        android:id="@+id/imgEmpty"
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:background="@drawable/bg_icon_circle"
+        android:importantForAccessibility="no"
+        android:padding="24dp"
+        android:src="@drawable/ic_leaf"
+        app:tint="@color/lavender_primary" />
+
+    <TextView
+        android:id="@+id/tvEmptyTitle"
+        style="@style/Text.HV.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xl"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/tvEmptyBody"
+        style="@style/Text.HV.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_xxl"
+        android:layout_marginTop="@dimen/space_s"
+        android:layout_marginEnd="@dimen/space_xxl"
+        android:gravity="center"
+        android:textColor="@color/secondary_text" />
+</LinearLayout>

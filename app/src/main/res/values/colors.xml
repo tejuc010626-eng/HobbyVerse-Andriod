@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HobbyVerse palette -->
+    <color name="lavender_primary">#8B7BB5</color>
+    <color name="lavender_secondary">#E8E0F2</color>
+    <color name="lilac_muted">#B8A6D9</color>
+    <color name="ivory_warm">#F8F6F2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="beige_warm">#D8C5AE</color>
+    <color name="charcoal_text">#302D35</color>
+    <color name="secondary_text">#898493</color>
+    <color name="green_muted">#8BA58C</color>
+
+    <!-- Derived tones -->
+    <color name="lavender_dark">#6E5F98</color>
+    <color name="green_light">#E3ECE3</color>
+    <color name="green_dark">#5E7A60</color>
+    <color name="beige_dark">#8A6F52</color>
+    <!-- Streak leaf tiers (muted, editorial) -->
+    <color name="leaf_first">#8BA58C</color>
+    <color name="leaf_bronze">#B88A66</color>
+    <color name="leaf_silver">#A3A0AB</color>
+    <color name="leaf_indigo">#6E5F98</color>
+    <color name="leaf_golden">#C4A15A</color>
+    <color name="beige_light">#F1E9DF</color>
+    <color name="divider">#ECE8E2</color>
+    <color name="card_stroke">#EDE9F3</color>
+    <color name="danger_muted">#B46A6A</color>
+    <color name="image_scrim">#66302D35</color>
+    <color name="black">#FF000000</color>
+</resources>

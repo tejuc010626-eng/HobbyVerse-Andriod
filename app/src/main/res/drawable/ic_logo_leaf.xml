@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HobbyVerse mark: a single leaf inside a soft lavender circle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#8B7BB5"
+        android:pathData="M24,0A24,24 0,1 1,24 48A24,24 0,1 1,24 0Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,10C17.5,15 15.5,22 17.5,29C19,33.5 24,37 24,37C24,37 29,33.5 30.5,29C32.5,22 30.5,15 24,10Z" />
+    <path
+        android:strokeColor="#8B7BB5"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M24,16L24,38" />
+    <path
+        android:strokeColor="#8B7BB5"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M24,23L20.5,20M24,28L27.5,25" />
+</vector>
